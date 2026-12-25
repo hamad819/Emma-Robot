@@ -1,0 +1,12 @@
+# Emma AI dependencies (evidenced stack — confirm versions against the development environment)
+streamlit
+opencv-python
+ultralytics
+SpeechRecognition
+google-generativeai
+
+
+
+
+
+
