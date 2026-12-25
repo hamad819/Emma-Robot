@@ -24,3 +24,20 @@ Hamad Khan — BS Smart Computing AI student at Kyungdong University Global, Sou
 - GitHub: https://github.com/hamad819
 - LinkedIn: https://www.linkedin.com/in/hammad-khan-56903224b
 - Email: hamadkhandara@gmail.com
+## 📁 Project Structure
+
+Source modules are being organized into folders. The cleaned source code will be added module by module — secrets and API keys must stay in a `.env` file (see `.gitignore`), never in code.
+
+```
+Emma-Robot/
+├── main.py            # Entry-point scaffold (imports wired once modules are added)
+├── requirements.txt   # Evidenced dependencies — confirm versions against the dev environment
+├── .gitignore
+├── vision/            # YOLO object detection + OpenCV module
+├── voice/             # Speech recognition + wake-word activation module
+├── conversation/      # Gemini AI conversation + persistent memory module
+├── robotics/          # Robot control module
+└── interface/         # Streamlit dashboard/interface module
+```
+
+Each module folder contains a README describing what belongs there.
